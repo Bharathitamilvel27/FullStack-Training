@@ -1,0 +1,22 @@
+@import "tailwindcss";
+input{
+  background-color: rgb(187, 214, 236);
+  border-radius:8px;
+  margin:1px;
+  padding:1px;
+}
+
+button{
+  background-color: bisque;
+  border-radius: 100px;
+  padding-right:2px;
+  cursor:pointer;
+  min-width:100px;
+  margin: 5px;
+ 
+  box-shadow: 2px 2px 5px gray;
+}
+
+buttom:active{
+  box-shadow: gray;
+}
