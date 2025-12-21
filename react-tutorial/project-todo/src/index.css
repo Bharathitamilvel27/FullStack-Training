@@ -1,22 +1,23 @@
 @import "tailwindcss";
-input{
+input,textarea{
   background-color: rgb(187, 214, 236);
-  border-radius:8px;
+  border-radius:2px;
   margin:1px;
   padding:1px;
+
 }
 
 button{
-  background-color: bisque;
-  border-radius: 100px;
-  padding-right:2px;
+
+  border-radius: 2px;
+  padding:2px;
   cursor:pointer;
   min-width:100px;
-  margin: 5px;
- 
+  margin-left: 10px;
   box-shadow: 2px 2px 5px gray;
+  transition:all;
+  transition-duration: 0.4s;
 }
-
-buttom:active{
-  box-shadow: gray;
+button:active{
+  box-shadow: 1px 1px 1px 0px rgb(30, 225, 108);
 }
